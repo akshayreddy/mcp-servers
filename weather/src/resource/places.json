@@ -1,0 +1,223 @@
+[
+  {
+    "name": "banashankari",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "south",
+    "latitude": 12.9255,
+    "longitude": 77.5468
+  },
+  {
+    "name": "basavanagudi",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "south",
+    "latitude": 12.9422,
+    "longitude": 77.575
+  },
+  {
+    "name": "bellandur",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "east",
+    "latitude": 12.9304,
+    "longitude": 77.6784
+  },
+  {
+    "name": "bengaluru",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "center",
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "aliases": ["bangalore", "blr", "majestic", "city centre"]
+  },
+  {
+    "name": "btm layout",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "south",
+    "latitude": 12.9166,
+    "longitude": 77.6101,
+    "aliases": ["btm"]
+  },
+  {
+    "name": "domlur",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "east",
+    "latitude": 12.961,
+    "longitude": 77.6387
+  },
+  {
+    "name": "electronic city",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "south",
+    "latitude": 12.8452,
+    "longitude": 77.6602,
+    "aliases": ["ecity", "e city"]
+  },
+  {
+    "name": "hebbal",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "north",
+    "latitude": 13.0358,
+    "longitude": 77.597
+  },
+  {
+    "name": "hennur",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "north",
+    "latitude": 13.036,
+    "longitude": 77.641
+  },
+  {
+    "name": "hsr layout",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "south",
+    "latitude": 12.9116,
+    "longitude": 77.6474,
+    "aliases": ["hsr"]
+  },
+  {
+    "name": "indiranagar",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "east",
+    "latitude": 12.9784,
+    "longitude": 77.6408,
+    "aliases": ["indira nagar"]
+  },
+  {
+    "name": "jayanagar",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "south",
+    "latitude": 12.9308,
+    "longitude": 77.5838
+  },
+  {
+    "name": "jp nagar",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "south",
+    "latitude": 12.9063,
+    "longitude": 77.5857,
+    "aliases": ["j p nagar", "jayaprakash nagar"]
+  },
+  {
+    "name": "kempegowda airport",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "north",
+    "latitude": 13.1986,
+    "longitude": 77.7066,
+    "aliases": ["bengaluru airport", "bangalore airport", "blr airport", "kia"]
+  },
+  {
+    "name": "kengeri",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "west",
+    "latitude": 12.917,
+    "longitude": 77.483
+  },
+  {
+    "name": "koramangala",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "south",
+    "latitude": 12.9352,
+    "longitude": 77.6245
+  },
+  {
+    "name": "kr puram",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "east",
+    "latitude": 13.001,
+    "longitude": 77.696,
+    "aliases": ["krishnarajapuram", "k r puram"]
+  },
+  {
+    "name": "mahadevapura",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "east",
+    "latitude": 12.991,
+    "longitude": 77.696
+  },
+  {
+    "name": "malleshwaram",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "north",
+    "latitude": 13.0035,
+    "longitude": 77.5647,
+    "aliases": ["malleswaram"]
+  },
+  {
+    "name": "marathahalli",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "east",
+    "latitude": 12.9591,
+    "longitude": 77.6974,
+    "aliases": ["marathalli"]
+  },
+  {
+    "name": "mg road",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "center",
+    "latitude": 12.9756,
+    "longitude": 77.6066,
+    "aliases": ["brigade road"]
+  },
+  {
+    "name": "panathur",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "east",
+    "latitude": 12.936,
+    "longitude": 77.714
+  },
+  {
+    "name": "rajajinagar",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "west",
+    "latitude": 12.9915,
+    "longitude": 77.552,
+    "aliases": ["rajaji nagar"]
+  },
+  {
+    "name": "whitefield",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "east",
+    "latitude": 12.9698,
+    "longitude": 77.75
+  },
+  {
+    "name": "yelahanka",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "north",
+    "latitude": 13.1007,
+    "longitude": 77.5963
+  },
+  {
+    "name": "yeshwanthpur",
+    "state": "karnataka",
+    "country": "india",
+    "zone": "north",
+    "latitude": 13.028,
+    "longitude": 77.54,
+    "aliases": ["yeshwantpur"]
+  }
+]

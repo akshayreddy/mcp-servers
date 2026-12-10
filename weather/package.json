@@ -1,0 +1,55 @@
+{
+  "name": "@akshayreddy/weather-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for current weather and today's forecast from Open-Meteo, with a contributor-editable list of local places.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "weather",
+    "open-meteo",
+    "claude"
+  ],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akshayreddy/mcp-servers.git",
+    "directory": "weather"
+  },
+  "homepage": "https://github.com/akshayreddy/mcp-servers/tree/main/weather#readme",
+  "bugs": {
+    "url": "https://github.com/akshayreddy/mcp-servers/issues"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "weather-mcp-server": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsx scripts/build-tools.ts clean && tsc && tsx scripts/build-tools.ts copy-resources",
+    "prepublishOnly": "npm run validate-places && npm run build",
+    "add-place": "tsx scripts/add-place.ts",
+    "update-place": "tsx scripts/update-place.ts",
+    "delete-place": "tsx scripts/delete-place.ts",
+    "validate-places": "tsx scripts/validate-places.ts",
+    "test": "npm run validate-places"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

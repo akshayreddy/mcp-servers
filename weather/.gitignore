@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output (npm run build)
+dist/
+
+# npm pack output
+*.tgz
+
+# Environment / secrets
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
