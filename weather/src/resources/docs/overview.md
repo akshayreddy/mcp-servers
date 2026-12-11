@@ -1,6 +1,6 @@
 # Places: overview
 
-The weather tools find places by name in a local list, `src/resource/places.json`, before falling back to an online lookup. Anyone can add places to that list with a pull request.
+The weather tools find places by name in a local list, `src/resources/places.json`, before falling back to an online lookup. Anyone can add places to that list with a pull request.
 
 ## What a place looks like
 
@@ -22,7 +22,7 @@ The weather tools find places by name in a local list, `src/resource/places.json
 
 ## Where things live
 
-- Data: `src/resource/places.json`
+- Data: `src/resources/places.json`
 - Scripts (run from the `weather` folder): `npm run add-place`, `npm run update-place`, `npm run delete-place`, `npm run validate-places`
 
 ## Contribution flow
@@ -30,5 +30,5 @@ The weather tools find places by name in a local list, `src/resource/places.json
 1. Create a branch.
 2. Run the add, update or delete script (see the guide for each).
 3. Run `npm run validate-places` and fix anything it reports.
-4. Commit only `src/resource/places.json`.
+4. Commit only `src/resources/places.json`.
 5. Open a pull request, and say where you got the coordinates from.

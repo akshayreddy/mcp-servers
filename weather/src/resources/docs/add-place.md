@@ -1,6 +1,6 @@
 # How to add a place
 
-1. **Check it isn't already there.** Search `src/resource/places.json` for the name and for likely aliases.
+1. **Check it isn't already there.** Search `src/resources/places.json` for the name and for likely aliases.
 2. **Find the coordinates.** Look the place up on a map and note its latitude and longitude in decimal degrees (for example `12.936`, `77.714`).
 3. **Create a branch** for your change.
 4. **Run the script** from the `weather` folder.
@@ -21,7 +21,7 @@
    - `--aliases` is optional: other names people use, separated by commas.
    - Capital letters are fine. The script stores everything in lowercase.
 
-5. **Check the result.** The script keeps the file sorted and prints what it added. Open `src/resource/places.json` and look at the diff.
+5. **Check the result.** The script keeps the file sorted and prints what it added. Open `src/resources/places.json` and look at the diff.
 6. **Validate** the whole file:
 
    ```
@@ -29,7 +29,7 @@
    ```
 
 7. **Test it** (optional): ask the weather tool for the new place by name.
-8. **Commit** only `src/resource/places.json` and open a pull request.
+8. **Commit** only `src/resources/places.json` and open a pull request.
 
 ## If it fails
 

@@ -29,7 +29,7 @@ function regionTerms(all: Place[], place: Place): Set<string> {
 }
 
 /**
- * Local place-name -> coordinates lookup from src/resource/places.json, with no network calls.
+ * Local place-name -> coordinates lookup from src/resources/places.json, with no network calls.
  * The file is read on every call, so newly added places work without restarting the server.
  *
  * Accepts "Panathur", or a name with qualifiers such as "Springfield, Illinois".

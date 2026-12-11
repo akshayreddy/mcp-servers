@@ -3,7 +3,7 @@ import { parseArgs } from 'node:util';
 import { loadPlaces, placeLabel, savePlaces } from '../src/services/places.js';
 import { createPrompter, fail, selectPlace, valueFor } from './cli.js';
 
-const USAGE = `Delete a place from src/resource/places.json
+const USAGE = `Delete a place from src/resources/places.json
 
 Usage:
   npm run delete-place
@@ -55,7 +55,7 @@ try {
 
     savePlaces(places.filter(place => place !== target));
     console.log(`Deleted ${label}.`);
-    console.log('Next: run npm run validate-places, then commit src/resource/places.json and open a PR.');
+    console.log('Next: run npm run validate-places, then commit src/resources/places.json and open a PR.');
 } finally {
     prompter.close();
 }

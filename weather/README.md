@@ -2,7 +2,7 @@
 
 An [MCP](https://modelcontextprotocol.io) server that gives your AI assistant the current weather and today's forecast for any place, using the free [Open-Meteo](https://open-meteo.com) API. It runs on your own machine over stdio, with no API key needed.
 
-Places in a built-in list (a lot of Bangalore areas to start with) are found instantly and offline. Anything else is looked up online. You can add your own places by pull request.
+Places in a built-in list are found instantly and offline. Anything else is looked up online. You can add your own places by pull request.
 
 ## Requirements
 
@@ -27,6 +27,19 @@ For Claude Code:
 
 ```
 claude mcp add weather -- npx -y @akshayreddy/weather-mcp-server
+```
+
+For VS Code, add this to `.vscode/mcp.json` (or run `code --add-mcp '{"name":"weather","command":"npx","args":["-y","@akshayreddy/weather-mcp-server"]}'`):
+
+```json
+{
+  "servers": {
+    "weather": {
+      "command": "npx",
+      "args": ["-y", "@akshayreddy/weather-mcp-server"]
+    }
+  }
+}
 ```
 
 Restart the client afterwards.
@@ -57,7 +70,7 @@ Rain: chance up to 10%
 How a place name is resolved:
 
 1. Latitude and longitude, if you pass them.
-2. The local places list (`src/resource/places.json`), with no network call.
+2. The local places list (`src/resources/places.json`), with no network call.
 3. Open-Meteo's online place search.
 4. If nothing is found, the tool asks for coordinates, or points to how to add the place.
 
@@ -67,7 +80,7 @@ Step-by-step instructions for adding, updating or deleting a place in the list. 
 
 ## Adding places
 
-The list lives in [`src/resource/places.json`](src/resource/places.json). Each place has a name, state, country, coordinates, and optionally a `zone` (`north`, `south`, `east`, `west` or `center`, for big cities) and aliases. All text is lowercase.
+The list lives in [`src/resources/places.json`](src/resources/places.json). Each place has a name, state, country, coordinates, and optionally a `zone` (`north`, `south`, `east`, `west` or `center`, for big cities) and aliases. All text is lowercase.
 
 From a clone of this repository, in the `weather` folder:
 
@@ -79,7 +92,7 @@ npm run delete-place     # remove a place
 npm run validate-places  # check the whole file
 ```
 
-Then commit only `src/resource/places.json` and open a pull request, saying where you got the coordinates. Coordinates only need to be right to within a few kilometres. The `places-guide` tool, or the files in [`src/resource/docs`](src/resource/docs), have the full steps.
+Then commit only `src/resources/places.json` and open a pull request, saying where you got the coordinates. Coordinates only need to be right to within a few kilometres. The `places-guide` tool, or the files in [`src/resources/docs`](src/resources/docs), have the full steps.
 
 ## Development
 
@@ -103,17 +116,11 @@ scripts/        add-place, update-place, delete-place, validate-places, build he
 src/
   enums/        WeatherCode, Zone
   interfaces/   Open-Meteo response types, place types
-  resource/     places.json and the docs served by places-guide
+  resources/    places.json and the docs served by places-guide
   services/     places (load, validate, save) and geo-coordinate (name lookup)
   tools/        one file per MCP tool
   index.ts      creates the server and registers the tools
 ```
-
-## Releasing
-
-1. Update `version` in `package.json`.
-2. `npm run build` and `npm pack --dry-run` to check what will be published (only `dist` and this README).
-3. `npm publish --access public` (`prepublishOnly` validates the places file and builds first).
 
 ## Data and limits
 

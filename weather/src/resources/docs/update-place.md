@@ -2,7 +2,7 @@
 
 Use this to fix coordinates, rename a place, change its zone, or change its aliases.
 
-1. **Find the current entry** in `src/resource/places.json`, so you know its name, state and country.
+1. **Find the current entry** in `src/resources/places.json`, so you know its name, state and country.
 2. **Create a branch** for your change.
 3. **Run the script** from the `weather` folder.
 
@@ -25,14 +25,14 @@ Use this to fix coordinates, rename a place, change its zone, or change its alia
    - `--zone none` removes the zone, and `--aliases none` removes all aliases
    - `--aliases` replaces the whole list, so include the aliases you want to keep
 
-4. **Check the result.** The script prints each field it changed (before and after). Check the diff in `src/resource/places.json`.
+4. **Check the result.** The script prints each field it changed (before and after). Check the diff in `src/resources/places.json`.
 5. **Validate** the whole file:
 
    ```
    npm run validate-places
    ```
 
-6. **Commit** only `src/resource/places.json` and open a pull request. Say why you changed it, and where you got new coordinates from.
+6. **Commit** only `src/resources/places.json` and open a pull request. Say why you changed it, and where you got new coordinates from.
 
 ## If it fails
 

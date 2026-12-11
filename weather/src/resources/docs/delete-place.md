@@ -2,7 +2,7 @@
 
 Use this for places that were added by mistake, are duplicates, or no longer exist.
 
-1. **Find the entry** in `src/resource/places.json`, so you know its name, state and country.
+1. **Find the entry** in `src/resources/places.json`, so you know its name, state and country.
 2. **Create a branch** for your change.
 3. **Run the script** from the `weather` folder.
 
@@ -20,14 +20,14 @@ Use this for places that were added by mistake, are duplicates, or no longer exi
 
    `--state` and `--country` are only needed if the name exists in more than one place.
 
-4. **Check the result.** Open the diff of `src/resource/places.json` and confirm that only that entry was removed.
+4. **Check the result.** Open the diff of `src/resources/places.json` and confirm that only that entry was removed.
 5. **Validate** the whole file:
 
    ```
    npm run validate-places
    ```
 
-6. **Commit** only `src/resource/places.json` and open a pull request. Say why the place should be removed.
+6. **Commit** only `src/resources/places.json` and open a pull request. Say why the place should be removed.
 
 ## Good to know
 

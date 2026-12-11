@@ -67,7 +67,7 @@ export function registerWeatherCheck(server: McpServer): void {
                 }
 
                 if (local.status === 'found') {
-                    // 2. Found in src/resource/places.json (no network call)
+                    // 2. Found in src/resources/places.json (no network call)
                     lat = local.place.latitude;
                     lon = local.place.longitude;
                     placeName = local.place.label;

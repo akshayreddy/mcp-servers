@@ -4,8 +4,8 @@ import { fileURLToPath } from 'node:url';
 import * as z from 'zod/v4';
 import { Zone } from '../enums/zone.js';
 
-/** src/resource, found relative to this file so it works from any working directory. */
-export const RESOURCE_DIR = resolve(dirname(fileURLToPath(import.meta.url)), '../resource');
+/** src/resources, found relative to this file so it works from any working directory. */
+export const RESOURCE_DIR = resolve(dirname(fileURLToPath(import.meta.url)), '../resources');
 export const PLACES_FILE = join(RESOURCE_DIR, 'places.json');
 export const DOCS_DIR = join(RESOURCE_DIR, 'docs');
 

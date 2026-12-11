@@ -4,7 +4,7 @@ import type { McpServer } from '@modelcontextprotocol/server';
 import * as z from 'zod/v4';
 import { DOCS_DIR } from '../services/places.js';
 
-/** Which markdown file in src/resource/docs answers each topic. */
+/** Which markdown file in src/resources/docs answers each topic. */
 const DOC_FILES = {
     overview: 'overview.md',
     add: 'add-place.md',
@@ -18,7 +18,7 @@ export function registerPlacesGuide(server: McpServer): void {
         {
             description:
                 'Step-by-step documentation for developers on how to add, update or delete a place ' +
-                'in the local places list (src/resource/places.json), including the npm scripts to use and how to open a PR.',
+                'in the local places list (src/resources/places.json), including the npm scripts to use and how to open a PR.',
             inputSchema: z.object({
                 topic: z
                     .enum(['all', 'overview', 'add', 'update', 'delete'])

@@ -12,8 +12,8 @@ if (command === 'clean') {
     console.log('Removed dist/');
 } else if (command === 'copy-resources') {
     // tsc only compiles .ts files, so places.json and the docs are copied separately
-    cpSync(resolve(root, 'src/resource'), resolve(root, 'dist/resource'), { recursive: true });
-    console.log('Copied src/resource -> dist/resource');
+    cpSync(resolve(root, 'src/resources'), resolve(root, 'dist/resources'), { recursive: true });
+    console.log('Copied src/resources -> dist/resources');
 } else {
     console.error('Usage: tsx scripts/build-tools.ts <clean|copy-resources>');
     exit(1);

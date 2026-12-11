@@ -5,7 +5,7 @@ import { ZONE_VALUES } from '../src/enums/zone.js';
 import { PlaceSchema, loadPlaces, placeLabel, savePlaces, validatePlaces, type Place } from '../src/services/places.js';
 import { createPrompter, fail, selectPlace, splitList, toNumber, valueFor } from './cli.js';
 
-const USAGE = `Update a place in src/resource/places.json
+const USAGE = `Update a place in src/resources/places.json
 
 Usage:
   npm run update-place
@@ -122,7 +122,7 @@ try {
 
     savePlaces(updated);
     console.log(`\nUpdated ${placeLabel(parsed.data)}:\n${changes.join('\n')}`);
-    console.log('Next: run npm run validate-places, then commit src/resource/places.json and open a PR.');
+    console.log('Next: run npm run validate-places, then commit src/resources/places.json and open a PR.');
 } finally {
     prompter.close();
 }
